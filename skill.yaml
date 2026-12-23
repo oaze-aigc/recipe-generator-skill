@@ -1,0 +1,6 @@
+name: "recipe_generator"
+title: "美食菜谱"
+description: "触发词「帮我出菜谱」。把「今晚吃什么」变成一份能直接下厨的菜谱：用量精确、火候写清、翻车点提前标。"
+category: "Life"
+include_in_prompt: true
+version: "0.1.0"
